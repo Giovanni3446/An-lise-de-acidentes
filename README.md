@@ -36,7 +36,7 @@ O objetivo é demonstrar habilidades em:
 
 ```bash
 # 1. Clone o repositório
-git clone https://github.com/Giovanni3446/prf-dashboard.git
+git clone https://github.com/Giovanni3446/An-lise-de-acidentes.git
 cd prf-dashboard
 
 # 2. Instale as dependências
@@ -49,13 +49,6 @@ python gerar_dados.py
 streamlit run app.py
 ```
 
----
-
-## Deploy online (grátis)
-
-1. Acesse [share.streamlit.io](https://share.streamlit.io)
-3. Conecte o repositório e defina `app.py` como entry point
-4. Clique em **Deploy** — pronto, o link é público!
 
 ---
 
